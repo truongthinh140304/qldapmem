@@ -1,0 +1,10 @@
+D:\word pldapm\1150080157nguyentruongthinh-lap2\1150080157nguyentruongthinh-lap2\bin\Debug\1150080157nguyentruongthinh-lap2.exe.config
+D:\word pldapm\1150080157nguyentruongthinh-lap2\1150080157nguyentruongthinh-lap2\bin\Debug\1150080157nguyentruongthinh-lap2.exe
+D:\word pldapm\1150080157nguyentruongthinh-lap2\1150080157nguyentruongthinh-lap2\bin\Debug\1150080157nguyentruongthinh-lap2.pdb
+D:\word pldapm\1150080157nguyentruongthinh-lap2\1150080157nguyentruongthinh-lap2\obj\Debug\1150080157nguyentruongthinh-lap2.csproj.AssemblyReference.cache
+D:\word pldapm\1150080157nguyentruongthinh-lap2\1150080157nguyentruongthinh-lap2\obj\Debug\_1150080157nguyentruongthinh_lap2.Form1.resources
+D:\word pldapm\1150080157nguyentruongthinh-lap2\1150080157nguyentruongthinh-lap2\obj\Debug\_1150080157nguyentruongthinh_lap2.Properties.Resources.resources
+D:\word pldapm\1150080157nguyentruongthinh-lap2\1150080157nguyentruongthinh-lap2\obj\Debug\1150080157nguyentruongthinh-lap2.csproj.GenerateResource.cache
+D:\word pldapm\1150080157nguyentruongthinh-lap2\1150080157nguyentruongthinh-lap2\obj\Debug\1150080157nguyentruongthinh-lap2.csproj.CoreCompileInputs.cache
+D:\word pldapm\1150080157nguyentruongthinh-lap2\1150080157nguyentruongthinh-lap2\obj\Debug\1150080157nguyentruongthinh-lap2.exe
+D:\word pldapm\1150080157nguyentruongthinh-lap2\1150080157nguyentruongthinh-lap2\obj\Debug\1150080157nguyentruongthinh-lap2.pdb
