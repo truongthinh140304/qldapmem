@@ -1,0 +1,9 @@
+D:\word pldapm\TH2-LAP6\TH2-LAP6\obj\Debug\TH2-LAP6.csproj.AssemblyReference.cache
+D:\word pldapm\TH2-LAP6\TH2-LAP6\obj\Debug\TH2_LAP6.Properties.Resources.resources
+D:\word pldapm\TH2-LAP6\TH2-LAP6\obj\Debug\TH2-LAP6.csproj.GenerateResource.cache
+D:\word pldapm\TH2-LAP6\TH2-LAP6\obj\Debug\TH2-LAP6.csproj.CoreCompileInputs.cache
+D:\word pldapm\TH2-LAP6\TH2-LAP6\bin\Debug\TH2-LAP6.exe.config
+D:\word pldapm\TH2-LAP6\TH2-LAP6\bin\Debug\TH2-LAP6.exe
+D:\word pldapm\TH2-LAP6\TH2-LAP6\bin\Debug\TH2-LAP6.pdb
+D:\word pldapm\TH2-LAP6\TH2-LAP6\obj\Debug\TH2-LAP6.exe
+D:\word pldapm\TH2-LAP6\TH2-LAP6\obj\Debug\TH2-LAP6.pdb

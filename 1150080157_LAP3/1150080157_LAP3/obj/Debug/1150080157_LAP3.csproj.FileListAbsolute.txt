@@ -1,0 +1,10 @@
+D:\word pldapm\1150080157_LAP3\1150080157_LAP3\bin\Debug\1150080157_LAP3.exe.config
+D:\word pldapm\1150080157_LAP3\1150080157_LAP3\bin\Debug\1150080157_LAP3.exe
+D:\word pldapm\1150080157_LAP3\1150080157_LAP3\bin\Debug\1150080157_LAP3.pdb
+D:\word pldapm\1150080157_LAP3\1150080157_LAP3\obj\Debug\1150080157_LAP3.csproj.AssemblyReference.cache
+D:\word pldapm\1150080157_LAP3\1150080157_LAP3\obj\Debug\_1150080157_LAP3.Form1.resources
+D:\word pldapm\1150080157_LAP3\1150080157_LAP3\obj\Debug\_1150080157_LAP3.Properties.Resources.resources
+D:\word pldapm\1150080157_LAP3\1150080157_LAP3\obj\Debug\1150080157_LAP3.csproj.GenerateResource.cache
+D:\word pldapm\1150080157_LAP3\1150080157_LAP3\obj\Debug\1150080157_LAP3.csproj.CoreCompileInputs.cache
+D:\word pldapm\1150080157_LAP3\1150080157_LAP3\obj\Debug\1150080157_LAP3.exe
+D:\word pldapm\1150080157_LAP3\1150080157_LAP3\obj\Debug\1150080157_LAP3.pdb

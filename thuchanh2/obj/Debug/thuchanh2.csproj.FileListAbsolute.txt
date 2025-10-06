@@ -1,0 +1,9 @@
+D:\word pldapm\thuchanh2\obj\Debug\thuchanh2.csproj.AssemblyReference.cache
+D:\word pldapm\thuchanh2\obj\Debug\thuchanh2.Properties.Resources.resources
+D:\word pldapm\thuchanh2\obj\Debug\thuchanh2.csproj.GenerateResource.cache
+D:\word pldapm\thuchanh2\obj\Debug\thuchanh2.csproj.CoreCompileInputs.cache
+D:\word pldapm\thuchanh2\bin\Debug\thuchanh2.exe.config
+D:\word pldapm\thuchanh2\bin\Debug\thuchanh2.exe
+D:\word pldapm\thuchanh2\bin\Debug\thuchanh2.pdb
+D:\word pldapm\thuchanh2\obj\Debug\thuchanh2.exe
+D:\word pldapm\thuchanh2\obj\Debug\thuchanh2.pdb

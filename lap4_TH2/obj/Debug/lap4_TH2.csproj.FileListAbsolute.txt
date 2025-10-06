@@ -1,0 +1,9 @@
+D:\word pldapm\lap4_TH2\obj\Debug\lap4_TH2.csproj.AssemblyReference.cache
+D:\word pldapm\lap4_TH2\obj\Debug\lap4_TH2.Properties.Resources.resources
+D:\word pldapm\lap4_TH2\obj\Debug\lap4_TH2.csproj.GenerateResource.cache
+D:\word pldapm\lap4_TH2\obj\Debug\lap4_TH2.csproj.CoreCompileInputs.cache
+D:\word pldapm\lap4_TH2\bin\Debug\lap4_TH2.exe.config
+D:\word pldapm\lap4_TH2\bin\Debug\lap4_TH2.exe
+D:\word pldapm\lap4_TH2\bin\Debug\lap4_TH2.pdb
+D:\word pldapm\lap4_TH2\obj\Debug\lap4_TH2.exe
+D:\word pldapm\lap4_TH2\obj\Debug\lap4_TH2.pdb

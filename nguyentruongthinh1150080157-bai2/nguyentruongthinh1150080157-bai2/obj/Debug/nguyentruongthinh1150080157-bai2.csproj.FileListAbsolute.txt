@@ -1,0 +1,7 @@
+D:\word pldapm\nguyentruongthinh1150080157-bai2\nguyentruongthinh1150080157-bai2\bin\Debug\nguyentruongthinh1150080157-bai2.exe.config
+D:\word pldapm\nguyentruongthinh1150080157-bai2\nguyentruongthinh1150080157-bai2\bin\Debug\nguyentruongthinh1150080157-bai2.exe
+D:\word pldapm\nguyentruongthinh1150080157-bai2\nguyentruongthinh1150080157-bai2\bin\Debug\nguyentruongthinh1150080157-bai2.pdb
+D:\word pldapm\nguyentruongthinh1150080157-bai2\nguyentruongthinh1150080157-bai2\obj\Debug\nguyentruongthinh1150080157-bai2.csproj.AssemblyReference.cache
+D:\word pldapm\nguyentruongthinh1150080157-bai2\nguyentruongthinh1150080157-bai2\obj\Debug\nguyentruongthinh1150080157-bai2.csproj.CoreCompileInputs.cache
+D:\word pldapm\nguyentruongthinh1150080157-bai2\nguyentruongthinh1150080157-bai2\obj\Debug\nguyentruongthinh1150080157-bai2.exe
+D:\word pldapm\nguyentruongthinh1150080157-bai2\nguyentruongthinh1150080157-bai2\obj\Debug\nguyentruongthinh1150080157-bai2.pdb
